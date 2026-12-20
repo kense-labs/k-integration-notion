@@ -1,0 +1,8 @@
+{
+  "scope": "Notion 数据库查询分页客户端：校验 32 位十六进制库 ID、page_size 1..100、游标分页及 429 限流退避。",
+  "domain": "数据库 ID 格式、页大小 0..101、空页/末页游标及 429 限流状态组合。",
+  "mutant": [
+    "page_size < 1 || page_size > 100",
+    "page_size < 1 || page_size > 101"
+  ]
+}
