@@ -20,5 +20,12 @@ fn main() {
     // 03: empty database returns 0 rows
     let p0 = integration_notion::query_pages(db, 0, 0, 10, 200, 0);
     assert(p0.ok && p0.returned == 0 && !p0.has_more);
+    // diagnostic coverage
+    assert(integration_notion::notion_diagnostic(0) == "ok");
+    assert(integration_notion::notion_diagnostic(1) == "invalid_notion_database_id");
+    assert(integration_notion::notion_diagnostic(2) == "invalid_page_size_or_offset");
+    assert(integration_notion::notion_diagnostic(3) == "notion_rate_limited_429");
+    assert(integration_notion::notion_diagnostic(99) == "unknown_notion_error");
+    assert(integration_notion::notion_diagnostic(-1) == "unknown_notion_error");
     print("E2E OK");
 }
