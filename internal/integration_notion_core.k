@@ -1,4 +1,4 @@
-namespace core;
+namespace integration_notion_core;
 import std;
 
 fn valid_hex32(s: const u8[:]) -> bool {

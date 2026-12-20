@@ -1,6 +1,6 @@
 namespace integration_notion;
 import std;
-import .internal.core;
+import .internal.integration_notion_core;
 
 struct NotionPage {
     ok:              bool = false,
@@ -27,7 +27,7 @@ fn query_pages(
     http_status:  i64,
     retry_after:  i64,
 ) -> NotionPage {
-    if !core::valid_hex32(db_id) {
+    if !integration_notion_core::valid_hex32(db_id) {
         return NotionPage { ok: false, rc: 1, .. };
     }
     if total < 0 || start_cursor < 0 || start_cursor > total || page_size < 1 || page_size > 100 {
