@@ -1,6 +1,6 @@
 # k-integration-notion
 
-K0594 · 文档数据接口 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K0594 · 文档数据接口 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 Notion 数据库查询分页客户端：校验 32 位十六进制库 ID、page_size 1..100、游标分页及 429 限流退避。
 
@@ -11,7 +11,7 @@ Notion 数据库查询分页客户端：校验 32 位十六进制库 ID、page_s
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import integration_notion;`：
 
 ```sh
-k add kense-labs/k-integration-notion --version "^0.1.0"
+k add kense-labs/k-integration-notion --version "^0.1.1"
 k lock
 k audit
 ```
