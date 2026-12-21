@@ -1,7 +1,7 @@
 namespace integration_notion_core;
 import std;
 
-fn valid_hex32(s: const u8[:]) -> bool {
+inline fn valid_hex32(s: const u8[:]) -> bool {
     var hex_cnt: i64 = 0;
     for i in s.len {
         let c = s[i];

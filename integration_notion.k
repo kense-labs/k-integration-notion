@@ -11,7 +11,7 @@ struct NotionPage {
     retry_after_sec: i64  = 0,
 }
 
-fn notion_diagnostic(rc: i64) -> const u8[:] {
+inline fn notion_diagnostic(rc: i64) -> const u8[:] {
     if rc == 0 { return "ok"; }
     if rc == 1 { return "invalid_notion_database_id"; }
     if rc == 2 { return "invalid_page_size_or_offset"; }
@@ -19,7 +19,7 @@ fn notion_diagnostic(rc: i64) -> const u8[:] {
     return "unknown_notion_error";
 }
 
-fn query_pages(
+inline fn query_pages(
     db_id:        const u8[:],
     total:        i64,
     start_cursor: i64,
